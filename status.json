@@ -2,6 +2,7 @@
   "notices": [
     {
       "id": "win-riot-block-2026-11",
+      "rev": 2,
       "level": "warn",
       "platforms": [
         "windows"
@@ -11,13 +12,13 @@
         "type": "discord"
       },
       "tr": {
-        "title": "Windows'ta skinler geçici olarak oyuna yüklenmiyor",
-        "body": "Riot'un 24 Kasım güncellemesiyle Vanguard, uygulamaların oyuna dosya yüklemesini engellemeye başladı. Bu yüzden Windows'ta seçtiğin skin şu an maçta görünmeyebilir. Sorun Autrex'ten değil; çözüm üzerinde çalışılıyor ve çıktığında Autrex kendiliğinden güncellenir. Mac'te skinler çalışmaya devam ediyor.",
+        "title": "Windows'ta skin changer şimdilik durduruldu",
+        "body": "Windows tarafında skin changer için yaptığımız çalışmalar Vanguard'a takılıyor ve bu durum hesaplarınızı riske atabilir. Bu nedenle Windows'ta skin changer özelliğini şimdilik durduruyoruz. Autrex'in diğer özelliklerini kullanmaya devam edebilirsiniz. Mac kullanıcıları için destek verilmeye devam edilecek.",
         "action": "Discord'da takip et"
       },
       "en": {
-        "title": "Skins temporarily not loading in game on Windows",
-        "body": "Since Riot's November 24 update, Vanguard blocks apps from loading files into the game, so your chosen skin may not show in matches on Windows right now. This isn't caused by Autrex; a fix is in progress and Autrex updates itself once it's out. Skins keep working on Mac.",
+        "title": "Skin changer paused on Windows for now",
+        "body": "Our work on the skin changer for Windows is running into Vanguard, which could put your accounts at risk. For this reason we're pausing the skin changer feature on Windows for now. You can keep using all of Autrex's other features. Mac users will continue to be supported.",
         "action": "Follow on Discord"
       }
     }
