@@ -1,3 +1,28 @@
 {
-  "notices": []
+  "notices": [
+    {
+      "id": "win-skins-back-4.0.23",
+      "level": "fix",
+      "platforms": [
+        "windows"
+      ],
+      "maxVersion": "4.0.22",
+      "dismissible": true,
+      "popup": true,
+      "action": {
+        "type": "url",
+        "url": "https://github.com/Spryzenweb/Autrex/releases/latest"
+      },
+      "tr": {
+        "title": "Windows'ta skin changer geri döndü",
+        "body": "Autrex 4.0.23 ile skin changer Windows'ta yeniden çalışıyor: kostümler yeni yöntemle (WadAlign) doğrudan oyunun dosyalarına yazılıyor, maç bitince dosyalar eski hâline dönüyor. Güncellemeyi almak için Autrex'i yeniden başlat ya da yeni sürümü indir.",
+        "action": "Yeni sürümü indir"
+      },
+      "en": {
+        "title": "The skin changer is back on Windows",
+        "body": "With Autrex 4.0.23 the skin changer works on Windows again: skins are written straight into the game's files with the new method (WadAlign), and the files go back to normal when the match ends. Restart Autrex to get the update, or download the new version.",
+        "action": "Download the new version"
+      }
+    }
+  ]
 }
