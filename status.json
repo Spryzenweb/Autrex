@@ -23,6 +23,29 @@
         "body": "With Autrex 4.0.23 the skin changer works on Windows again: skins are written straight into the game's files with the new method (WadAlign), and the files go back to normal when the match ends. Restart Autrex to get the update, or download the new version.",
         "action": "Download the new version"
       }
+    },
+    {
+      "id": "win-skins-live-4.0.23",
+      "level": "fix",
+      "platforms": [
+        "windows"
+      ],
+      "minVersion": "4.0.23",
+      "dismissible": true,
+      "popup": false,
+      "action": {
+        "type": "discord"
+      },
+      "tr": {
+        "title": "Skin changer Windows'ta çalışıyor",
+        "body": "Kostümler artık LTK olmadan, doğrudan oyunun kendi dosyalarına yazılıyor ve maç bitince dosyalar geri alınıyor. Maçtan önce kostümünü seç, Autrex'i maç bitene kadar açık tut. Sorun yaşarsan Discord'dan yaz.",
+        "action": "Discord'da bildir"
+      },
+      "en": {
+        "title": "The skin changer works on Windows",
+        "body": "Skins are now written straight into the game's own files, without LTK, and the files are put back when the match ends. Pick your skin before the match and keep Autrex open until it ends. If something goes wrong, tell us on Discord.",
+        "action": "Report on Discord"
+      }
     }
   ]
 }
