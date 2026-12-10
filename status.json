@@ -1,26 +1,3 @@
 {
-  "notices": [
-    {
-      "id": "win-riot-block-2026-11",
-      "rev": 2,
-      "level": "warn",
-      "platforms": [
-        "windows"
-      ],
-      "dismissible": true,
-      "action": {
-        "type": "discord"
-      },
-      "tr": {
-        "title": "Windows'ta skin changer şimdilik durduruldu",
-        "body": "Windows tarafında skin changer için yaptığımız çalışmalar Vanguard'a takılıyor ve bu durum hesaplarınızı riske atabilir. Bu nedenle Windows'ta skin changer özelliğini şimdilik durduruyoruz. Autrex'in diğer özelliklerini kullanmaya devam edebilirsiniz. Mac kullanıcıları için destek verilmeye devam edilecek.",
-        "action": "Discord'da takip et"
-      },
-      "en": {
-        "title": "Skin changer paused on Windows for now",
-        "body": "Our work on the skin changer for Windows is running into Vanguard, which could put your accounts at risk. For this reason we're pausing the skin changer feature on Windows for now. You can keep using all of Autrex's other features. Mac users will continue to be supported.",
-        "action": "Follow on Discord"
-      }
-    }
-  ]
+  "notices": []
 }
