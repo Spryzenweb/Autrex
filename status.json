@@ -1,25 +1,3 @@
 {
-  "notices": [
-    {
-      "id": "win-riot-block-2026-12",
-      "level": "warn",
-      "platforms": [
-        "windows"
-      ],
-      "dismissible": true,
-      "action": {
-        "type": "discord"
-      },
-      "tr": {
-        "title": "Windows'ta skin changer şu an çalışmıyor",
-        "body": "Kullandığımız yöntem Windows cihazlarda fixlendi. Alternatif bir çözüm arayışındayız; gelişme olunca Discord'dan haber vereceğiz.",
-        "action": "Discord'da takip et"
-      },
-      "en": {
-        "title": "The skin changer is not working on Windows right now",
-        "body": "The method we use has been patched on Windows. We're looking for an alternative solution and will post news on Discord.",
-        "action": "Follow on Discord"
-      }
-    }
-  ]
+  "notices": []
 }
